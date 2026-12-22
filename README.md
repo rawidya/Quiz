@@ -2,20 +2,20 @@
 
 Aplikasi kuis interaktif berbasis web untuk latihan soal sekolah (persiapan LKS). Pengguna bisa memilih mata pelajaran, mengatur jumlah soal, menjawab pilihan ganda, lalu melihat skor akhir.
 
-## ✨ Fitur
+## Fitur
 
 - Pilihan mata pelajaran: **Pendidikan Pancasila, Bahasa Indonesia, Bahasa Inggris, Agama, dan Matematika**
 - Soal matematika dengan dukungan render rumus menggunakan **KaTeX** dan gambar SVG
 - Mode terang / gelap
 - Kuis dapat dimainkan langsung di browser tanpa server
 
-## 🧰 Teknologi
+## Teknologi
 
 - HTML, CSS, JavaScript (vanilla)
 - [KaTeX](https://katex.org/) via CDN untuk render ekspresi matematika
 - Data soal disimpan sebagai JSON (`public/data/soal.json`, `soal_bergambar.json`)
 
-## 🗂️ Struktur
+## Struktur
 
 ```
 Quiz/
@@ -29,7 +29,7 @@ Quiz/
 └── kumpulan_*soal*.md      # Sumber soal dalam bentuk markdown
 ```
 
-## 🚀 Menjalankan
+## Menjalankan
 
 ```bash
 git clone https://github.com/rawidya/Quiz.git
